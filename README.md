@@ -117,6 +117,8 @@ An interactive Power BI dashboard was developed using historical testing data.
 - Air quality testing records
 - Interactive date range filter
 
+![Power BI Dashboard](dashboard.png)
+
 [Download Power BI Dashboard](powerbi.pbix)
 
 ## Project Files
